@@ -1,0 +1,21 @@
+# Ignore CMake build
+/build/
+/CMakeFiles/
+/CMakeCache.txt
+/cmake_install.cmake
+/Makefile
+
+# Ignore binaries
+/LibrarySystem
+/Tests
+
+# Ignore data files
+data/*.db
+*.log
+
+# Ignore editor files
+*.swp
+*.swo
+.DS_Store
+*.exe
+*.out
